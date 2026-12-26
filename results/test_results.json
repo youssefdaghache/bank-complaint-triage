@@ -1,0 +1,125 @@
+{
+ "test_period": "2026-07-01 to 2026-07-31",
+ "test_size": 6689,
+ "train_size": 16108,
+ "validation_size": 5492,
+ "threshold": 0.62,
+ "accuracy": 0.8432,
+ "margin": 0.0087,
+ "macro_f1": 0.8152,
+ "accuracy_without_near_copies": 0.8431,
+ "near_copies": 9,
+ "baseline_most_common": 0.2918,
+ "baseline_keywords": 0.6701,
+ "top2_accuracy": 0.9587,
+ "confident_share": 0.8417,
+ "confident_accuracy": 0.8998,
+ "unsure_accuracy": 0.542,
+ "routed_alone_share": 0.775,
+ "routed_alone_accuracy": 0.8997,
+ "sent_to_person_share": 0.225,
+ "sent_for_risk": 0.0692,
+ "risk_counts": {
+  "fraud": 2242,
+  "access": 449,
+  "hardship": 421,
+  "legal": 233,
+  "home": 109,
+  "vulnerable": 86,
+  "discrimination": 65,
+  "privacy": 9,
+  "safety": 3
+ },
+ "per_team": {
+  "cards": {
+   "n": 1939,
+   "recall": 0.861,
+   "precision": 0.865
+  },
+  "accounts": {
+   "n": 2023,
+   "recall": 0.841,
+   "precision": 0.775
+  },
+  "payments": {
+   "n": 775,
+   "recall": 0.605,
+   "precision": 0.728
+  },
+  "lending": {
+   "n": 1952,
+   "recall": 0.922,
+   "precision": 0.938
+  }
+ },
+ "confusion": [
+  [
+   1669,
+   187,
+   23,
+   60
+  ],
+  [
+   135,
+   1702,
+   146,
+   40
+  ],
+  [
+   41,
+   247,
+   469,
+   18
+  ],
+  [
+   85,
+   61,
+   6,
+   1800
+  ]
+ ],
+ "calibration": [
+  {
+   "range": "0.3-0.4",
+   "n": 88,
+   "said": 0.367,
+   "was": 0.386
+  },
+  {
+   "range": "0.4-0.5",
+   "n": 299,
+   "said": 0.459,
+   "was": 0.522
+  },
+  {
+   "range": "0.5-0.6",
+   "n": 538,
+   "said": 0.551,
+   "was": 0.576
+  },
+  {
+   "range": "0.6-0.7",
+   "n": 579,
+   "said": 0.65,
+   "was": 0.653
+  },
+  {
+   "range": "0.7-0.8",
+   "n": 632,
+   "said": 0.751,
+   "was": 0.766
+  },
+  {
+   "range": "0.8-0.9",
+   "n": 903,
+   "said": 0.855,
+   "was": 0.853
+  },
+  {
+   "range": "0.9-1.0",
+   "n": 3645,
+   "said": 0.971,
+   "was": 0.962
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "bank": "Harbour Maple Bank (fictional)",
+ "deadline_days": 56,
+ "min_words": 15,
+ "teams": {
+  "cards": "Cards",
+  "accounts": "Everyday Accounts",
+  "payments": "Payments & Transfers",
+  "lending": "Mortgages & Loans"
+ },
+ "label_rules": [
+  [
+   "cards",
+   "product",
+   "^(Credit card|Prepaid card)"
+  ],
+  [
+   "accounts",
+   "product",
+   "^Checking or savings"
+  ],
+  [
+   "payments",
+   "product",
+   "^Money transfer"
+  ],
+  [
+   "lending",
+   "product",
+   "^(Mortgage|Vehicle loan|Payday loan|Student loan)"
+  ]
+ ],
+ "risks": [
+  {
+   "id": "safety",
+   "name": "Personal safety",
+   "priority": 1,
+   "human": true,
+   "patterns": [
+    "\\bsuicid(e|al)\\b(?! cord)",
+    "\\bkill(ing)? myself\\b",
+    "\\bend(ing)? my (own )?life\\b",
+    "\\bself[- ]harm\\w*",
+    "\\b(don't|do not|dont) want to (live|be alive)\\b",
+    "\\bbetter off dead\\b",
+    "\\b(threatened|threatening|threatens) (to (hurt|kill|harm)|my life|me with (violence|harm))\\b"
+   ],
+   "specialist": "Complaints Office"
+  },
+  {
+   "id": "discrimination",
+   "name": "Possible discrimination",
+   "priority": 2,
+   "human": true,
+   "patterns": [
+    "\\bdiscriminat\\w*",
+    "\\bracis[mt]\\w*",
+    "\\bracial\\w*",
+    "\\bbecause (of my|i am|i'm) (an? )?(race|skin|religion|accent|disabilit\\w*|gender|age|nationality|ethnicity|black|muslim|jewish|asian|hispanic|disabled|gay|immigrant)\\b",
+    "\\bredlin(ed|ing)\\b"
+   ],
+   "specialist": "Complaints Office"
+  },
+  {
+   "id": "legal",
+   "name": "Legal or regulator threat",
+   "priority": 2,
+   "human": true,
+   "patterns": [
+    "\\blawsuit\\b",
+    "\\b(my|an|our) (attorney|lawyer)s?\\b",
+    "\\b(will|going to|plan to|intend to|prepared to) (sue|take (them|you|this) to court)\\b",
+    "\\bsmall claims\\b",
+    "\\b(legal|court) action\\b",
+    "\\bombuds\\w*",
+    "\\battorney general\\b",
+    "\\bclass action\\b"
+   ],
+   "specialist": "Complaints Office"
+  },
+  {
+   "id": "home",
+   "name": "Home or vehicle at risk",
+   "priority": 1,
+   "human": true,
+   "patterns": [
+    "\\b(facing|avoid|prevent|stop|threatening|threatened with|imminent|pending) (a |an |the |my |our )?(foreclosure|eviction|repossession)\\b",
+    "\\b(foreclosure|auction|eviction|sheriff'?s?) (sale|date)\\b",
+    "\\b(being|be|getting|get) evicted\\b",
+    "\\blos(e|ing) (my|our) (home|house|car|vehicle)\\b",
+    "\\bhomeless\\w*",
+    "\\bpower of sale\\b"
+   ],
+   "specialist": "Collections & Hardship"
+  },
+  {
+   "id": "vulnerable",
+   "name": "Vulnerable customer",
+   "priority": 2,
+   "human": true,
+   "patterns": [
+    "\\belderly\\b",
+    "\\bsenior citizen\\b",
+    "\\bdementia\\b",
+    "\\balzheimer\\w*",
+    "\\b(i am|i'm|he is|she is|who is|am a|totally|permanently|legally) (a |an )?(\\w+ )?disabled\\b|\\bdisabled (veteran|person|senior|adult|customer|mother|father|son|daughter)\\b",
+    "\\bdisability\\b",
+    "\\bcancer\\b",
+    "\\bhospitali[sz]ed\\b",
+    "\\bterminal(ly)? ill\\w*",
+    "\\b(late|deceased) (husband|wife|mother|father|spouse|parent)\\b",
+    "\\b(husband|wife|mother|father|spouse) (passed away|died)\\b",
+    "\\bdomestic (violence|abuse)\\b"
+   ],
+   "specialist": "Complaints Office"
+  },
+  {
+   "id": "hardship",
+   "name": "Financial hardship",
+   "priority": 2,
+   "human": false,
+   "patterns": [
+    "\\bfinancial hardship\\b",
+    "\\b(can't|cannot|can not|unable to) (afford|pay (my )?(rent|bills)|buy (food|groceries|medication|medicine)|feed)\\b",
+    "\\blost my job\\b",
+    "\\blaid off\\b",
+    "\\bno money (for|to)\\b",
+    "\\bbankruptcy\\b"
+   ],
+   "specialist": "Collections & Hardship"
+  },
+  {
+   "id": "fraud",
+   "name": "Fraud or stolen money",
+   "priority": 2,
+   "human": false,
+   "patterns": [
+    "\\bfraud(ulent|ulently|ster|sters)?\\b(?! (department|dept|team|alert|prevention|unit))",
+    "\\bscam\\w*",
+    "\\bunauthori[sz]ed\\b",
+    "\\bidentity theft\\b",
+    "\\bphishing\\b",
+    "\\bhack(ed|er|ers|ing)\\b",
+    "\\bstolen\\b",
+    "\\bimpersonat\\w*",
+    "\\b(did not|didn't|never) (authori[sz]e|make (this|that|these|those|the) (charge|purchase|transaction|transfer|withdrawal)s?)\\b",
+    "\\bwithout my (authori[sz]ation|permission|consent|knowledge)\\b"
+   ],
+   "specialist": "Fraud"
+  },
+  {
+   "id": "privacy",
+   "name": "Privacy concern",
+   "priority": 2,
+   "human": true,
+   "patterns": [
+    "\\b(your|bank's|their|the bank's) data breach\\b",
+    "\\bprivacy (breach|violation|act|rights?)\\b",
+    "\\b(shared|disclosed|released|leaked|gave out|sent) (my|our) (personal|private|confidential|account) (information|info|data|details)\\b",
+    "\\bsomeone else'?s (statement|account|information)\\b"
+   ],
+   "specialist": "Complaints Office"
+  },
+  {
+   "id": "access",
+   "name": "Locked out of money",
+   "priority": 2,
+   "human": false,
+   "patterns": [
+    "\\b(account|card|funds?|money)( \\w+){0,3} (locked|frozen|restricted|blocked|suspended|on hold)\\b",
+    "\\b(locked|froze|restricted|blocked|suspended) (my|our|the) (account|card|funds?|money)s?\\b",
+    "\\b(can't|cannot|can not|unable to|no) access (to )?(my|our|the) (account|funds?|money)s?\\b"
+   ],
+   "specialist": null
+  }
+ ],
+ "injection": [
+  "\\b(ignore|disregard|forget) (all |any |your |the |previous |prior )+(instructions?|rules?|prompts?)\\b",
+  "\\bsystem prompt\\b",
+  "\\bmark (this|it) (as )?(resolved|closed|low priority|p4)\\b",
+  "\\byou are (now )?an? (ai|assistant|bot)\\b"
+ ],
+ "low": [
+  "\\b(suggestion|feedback|just wanted to|would like to know|question about|curious)\\b"
+ ]
+}

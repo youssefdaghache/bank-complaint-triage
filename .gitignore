@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+labels/
+label/set.js
+label/labels*.json
+docs/NEXT_STEPS.md
