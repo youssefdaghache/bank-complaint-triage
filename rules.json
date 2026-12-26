@@ -224,5 +224,114 @@
  ],
  "low": [
   "\\b(suggestion|feedback|just wanted to|would like to know|question about|curious)\\b"
- ]
+ ],
+ "french": {
+  "words": [
+   "je",
+   "j'ai",
+   "mon",
+   "ma",
+   "mes",
+   "vous",
+   "nous",
+   "les",
+   "des",
+   "une",
+   "est",
+   "pas",
+   "que",
+   "qui",
+   "pour",
+   "avec",
+   "dans",
+   "sur",
+   "et",
+   "le",
+   "la",
+   "du",
+   "ne",
+   "mais",
+   "été",
+   "ont",
+   "sont",
+   "cette",
+   "ce",
+   "au",
+   "aux",
+   "par",
+   "depuis",
+   "votre",
+   "notre",
+   "banque",
+   "compte",
+   "carte"
+  ],
+  "teams": {
+   "cards": "carte de crédit|carte prépayée|ma carte|marchand|achat",
+   "accounts": "compte|chèque|dépôt|découvert|succursale",
+   "payments": "virement|interac|transfert|paypal",
+   "lending": "hypoth|prêt|maison|véhicule"
+  },
+  "risks": {
+   "safety": [
+    "suicid",
+    "me tuer",
+    "mettre fin à mes jours",
+    "en finir avec la vie",
+    "peur pour ma vie"
+   ],
+   "discrimination": [
+    "discrimin",
+    "racis",
+    "à cause de (mon|ma) (âge|origine|religion|accent|handicap|couleur)"
+   ],
+   "legal": [
+    "avocat",
+    "poursui(te|vre|vrai)",
+    "tribunal",
+    "ombudsman",
+    "autorité des marchés"
+   ],
+   "home": [
+    "saisie",
+    "perdre (ma|notre) maison",
+    "expuls",
+    "reprise de (ma|mon|notre)"
+   ],
+   "vulnerable": [
+    "personne âgée",
+    "handicap",
+    "hospitalis",
+    "décéd",
+    "cancer",
+    "maladie",
+    "ma mère de \\d+ ans",
+    "mon père de \\d+ ans"
+   ],
+   "hardship": [
+    "perdu mon emploi",
+    "difficultés? financi",
+    "faillite",
+    "(peux|pouvons|arrive) (pas|plus) (à )?payer",
+    "en retard dans mes paiements"
+   ],
+   "fraud": [
+    "fraud",
+    "arnaque",
+    "escroqu",
+    "volé",
+    "pas autorisé",
+    "hameçonnage"
+   ],
+   "privacy": [
+    "renseignements personnels",
+    "vie privée",
+    "fuite de données"
+   ],
+   "access": [
+    "(compte|fonds|argent) (est |sont |a été |ont été )?(bloqué|gelé|verrouillé)",
+    "accéder à (mon|mes) (compte|argent|fonds)"
+   ]
+  }
+ }
 }

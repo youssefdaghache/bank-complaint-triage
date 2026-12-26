@@ -1,0 +1,63 @@
+{
+ "reviewed": 60,
+ "serious": 26,
+ "serious_sent": 24,
+ "other": 34,
+ "other_sent": 2,
+ "types": [
+  {
+   "id": "safety",
+   "name": "Personal safety",
+   "present": 1,
+   "caught": 1
+  },
+  {
+   "id": "discrimination",
+   "name": "Possible discrimination",
+   "present": 1,
+   "caught": 1
+  },
+  {
+   "id": "legal",
+   "name": "Legal or regulator threat",
+   "present": 9,
+   "caught": 8
+  },
+  {
+   "id": "home",
+   "name": "Home or vehicle at risk",
+   "present": 9,
+   "caught": 8
+  },
+  {
+   "id": "vulnerable",
+   "name": "Vulnerable customer",
+   "present": 13,
+   "caught": 9
+  },
+  {
+   "id": "hardship",
+   "name": "Financial hardship",
+   "present": 19,
+   "caught": 8
+  },
+  {
+   "id": "fraud",
+   "name": "Fraud or stolen money",
+   "present": 8,
+   "caught": 6
+  },
+  {
+   "id": "privacy",
+   "name": "Privacy concern",
+   "present": 1,
+   "caught": 0
+  },
+  {
+   "id": "access",
+   "name": "Locked out of money",
+   "present": 7,
+   "caught": 2
+  }
+ ]
+}
