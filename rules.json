@@ -43,7 +43,10 @@
     "\\bself[- ]harm\\w*",
     "\\b(don't|do not|dont) want to (live|be alive)\\b",
     "\\bbetter off dead\\b",
-    "\\b(threatened|threatening|threatens) (to (hurt|kill|harm)|my life|me with (violence|harm))\\b"
+    "\\b(threatened|threatening|threatens) (to (hurt|kill|harm)|my life|me with (violence|harm))\\b",
+    "\\bresult in my death\\b",
+    "\\b(take|taking) my own life\\b",
+    "\\bfear for my (life|safety)\\b"
    ],
    "specialist": "Complaints Office"
   },
@@ -74,7 +77,11 @@
     "\\b(legal|court) action\\b",
     "\\bombuds\\w*",
     "\\battorney general\\b",
-    "\\bclass action\\b"
+    "\\bclass action\\b",
+    "\\b(lawyer|litigation)\\b",
+    "(?<!power of )\\battorney\\b(?! general)",
+    "\\btake legal\\b",
+    "\\bsuing\\b"
    ],
    "specialist": "Complaints Office"
   },
@@ -89,7 +96,13 @@
     "\\b(being|be|getting|get) evicted\\b",
     "\\blos(e|ing) (my|our) (home|house|car|vehicle)\\b",
     "\\bhomeless\\w*",
-    "\\bpower of sale\\b"
+    "\\bpower of sale\\b",
+    "\\bforeclos(e|ed|ing|ure)\\b",
+    "\\bevict(ed|ion|ing)?\\b",
+    "\\b(repossess(ed|ion|ing)?|repo)\\b",
+    "\\b(take|taking|keep|save|saving) (my|our) (home|house)\\b",
+    "\\b(kick|kicking|kicked) (me|us) out\\b",
+    "\\bbehind on (my |our |the )?(mortgage|rent)\\b"
    ],
    "specialist": "Collections & Hardship"
   },
@@ -110,7 +123,19 @@
     "\\bterminal(ly)? ill\\w*",
     "\\b(late|deceased) (husband|wife|mother|father|spouse|parent)\\b",
     "\\b(husband|wife|mother|father|spouse) (passed away|died)\\b",
-    "\\bdomestic (violence|abuse)\\b"
+    "\\bdomestic (violence|abuse)\\b",
+    "\\bdeceased\\b",
+    "\\bdeath certificate\\b",
+    "\\b(mother|father|mom|dad|parent|husband|wife|spouse|son|daughter|brother|sister|grandmother|grandfather)( \\w+)?( has| had)? (died|passed)\\b",
+    "\\bmedical (emergency|treatments?|condition|care|issues?|crisis|leave)\\b",
+    "\\b(surgery|chemotherapy|stroke|heart attack|caregiver|bedridden)\\b",
+    "\\bdiagnosed\\b",
+    "\\bin the hospital\\b",
+    "\\b(chronic|serious|severe|terminal) (illness|health|pain|medical)\\b",
+    "\\b(can't|cannot|can not|cant) use my (hands|arms|legs)\\b",
+    "\\bdoctor'?s note\\b",
+    "\\b(single|widowed) (mother|father|mom|dad|parent)\\b",
+    "\\b(widow|widower|blind|deaf|wheelchair)\\b"
    ],
    "specialist": "Complaints Office"
   },
@@ -125,7 +150,16 @@
     "\\blost my job\\b",
     "\\blaid off\\b",
     "\\bno money (for|to)\\b",
-    "\\bbankruptcy\\b"
+    "\\bbankruptcy\\b",
+    "\\b(unemployed|unemployment|furlough\\w*)\\b",
+    "\\b(lost|loss|losing) (my|his|her|our) (job|income)\\b",
+    "\\bends meet\\b",
+    "\\b(basic|daily) (necessities|living expenses|needs)\\b",
+    "\\b(can't|cannot|can not|unable to|couldn't|could not) (\\w+ )?(pay|make|afford|cover) (my |our |the )?(rent|bills?|payments?|mortgage|groceries|food|loans?)\\b",
+    "\\bfinancial (distress|difficult(y|ies)|struggles?|emergency)\\b",
+    "\\b(late|behind) on (my |our )?(rent|bills|payments)\\b",
+    "\\bnot? (have )?(any )?money for\\b",
+    "\\bwithout any money\\b"
    ],
    "specialist": "Collections & Hardship"
   },
@@ -169,7 +203,15 @@
    "patterns": [
     "\\b(account|card|funds?|money)( \\w+){0,3} (locked|frozen|restricted|blocked|suspended|on hold)\\b",
     "\\b(locked|froze|restricted|blocked|suspended) (my|our|the) (account|card|funds?|money)s?\\b",
-    "\\b(can't|cannot|can not|unable to|no) access (to )?(my|our|the) (account|funds?|money)s?\\b"
+    "\\b(can't|cannot|can not|unable to|no) access (to )?(my|our|the) (account|funds?|money)s?\\b",
+    "\\b(restricted|blocked|denied|locked|lost|no|without) (all )?access to (my|our) (own |savings |checking |bank |online )*(account|funds?|money)s?\\b",
+    "\\b(withholding|holding|release|releasing|return|froze|freezing|frozen) (all )?(of )?(my|our) (\\w+ )?(funds?|money|balance|deposit|paycheck)\\b",
+    "\\b(freezing|blocking|freeze) (of )?my (\\w+ )?(account|assets|funds|transactions?)\\b",
+    "\\bunable to access (my|our)\\b",
+    "\\bblocked from accessing\\b",
+    "\\bfunds are (frozen|held|on hold)\\b",
+    "\\blocked out of (my|our)\\b",
+    "\\bclosed my account\\b[^.]{0,80}\\b(money|funds|balance|check)\\b"
    ],
    "specialist": null
   }
