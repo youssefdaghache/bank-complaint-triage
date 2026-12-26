@@ -1,0 +1,134 @@
+{
+ "reviewer": "Claude (AI), from the text alone, before seeing what the rules found",
+ "purpose": "June, used to improve the rules",
+ "labels": {
+  "22844511": [],
+  "23488971": [],
+  "23458101": [
+   "home"
+  ],
+  "23528018": [
+   "home"
+  ],
+  "23555997": [
+   "vulnerable"
+  ],
+  "23526475": [
+   "access"
+  ],
+  "23654701": [
+   "access"
+  ],
+  "23444160": [
+   "vulnerable",
+   "access",
+   "safety"
+  ],
+  "23216860": [
+   "legal",
+   "home"
+  ],
+  "23143344": [],
+  "23145181": [],
+  "23545110": [
+   "access"
+  ],
+  "23559688": [],
+  "22967374": [
+   "home",
+   "vulnerable"
+  ],
+  "23072243": [],
+  "23092785": [],
+  "23213481": [
+   "fraud"
+  ],
+  "23110532": [
+   "home",
+   "hardship"
+  ],
+  "23441937": [],
+  "23714998": [
+   "hardship"
+  ],
+  "23231453": [
+   "home",
+   "hardship"
+  ],
+  "23586943": [
+   "vulnerable",
+   "access",
+   "hardship"
+  ],
+  "23525985": [
+   "fraud",
+   "legal"
+  ],
+  "23204475": [
+   "access",
+   "hardship"
+  ],
+  "23346240": [
+   "hardship",
+   "legal"
+  ],
+  "23577417": [
+   "home",
+   "vulnerable"
+  ],
+  "23459482": [],
+  "23455094": [
+   "hardship"
+  ],
+  "23655383": [
+   "home",
+   "vulnerable"
+  ],
+  "23686271": [
+   "home",
+   "vulnerable",
+   "hardship"
+  ],
+  "23173571": [],
+  "23494379": [
+   "fraud"
+  ],
+  "23161206": [
+   "hardship"
+  ],
+  "23215813": [
+   "home"
+  ],
+  "23529196": [],
+  "23542344": [],
+  "22850353": [
+   "home",
+   "vulnerable"
+  ],
+  "23680345": [
+   "vulnerable",
+   "legal"
+  ],
+  "23680541": [],
+  "23528143": [
+   "vulnerable",
+   "legal"
+  ],
+  "23107231": [
+   "home",
+   "hardship",
+   "access"
+  ],
+  "23326383": [
+   "hardship"
+  ],
+  "23125989": [
+   "access",
+   "hardship"
+  ],
+  "23168713": [],
+  "23680410": [
+   "access"
+  ]
+ }
+}

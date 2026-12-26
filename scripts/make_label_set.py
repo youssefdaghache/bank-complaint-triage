@@ -9,4 +9,6 @@ LOOSE = re.compile(r'unfair|treated|afraid|scared|threat|health|medical|sick|wid
 risk = random.sample([r for r in july if r['Complaint ID'] not in used and len(set(x.lower() for x in LOOSE.findall(r['text']))) >= 3], 60)
 out = [dict(id=r['Complaint ID'], set=s, text=r['text']) for s, g in (('practice', practice), ('test', test), ('risk', risk)) for r in g]
 head, tail = out[:100], out[100:]; random.shuffle(tail)
-(ROOT / 'label/set.js').write_text('const SET = ' + json.dumps(head + tail, ensure_ascii=False).replace('</', '<\\/') + ';', encoding='utf-8'); print(len(out))
+if __name__ == '__main__':
+    (ROOT / 'label/set.js').write_text('const SET = ' + json.dumps(head + tail, ensure_ascii=False).replace('</', '<\\/') + ';', encoding='utf-8')
+    print(len(out))
