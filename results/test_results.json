@@ -15,20 +15,20 @@
  "confident_share": 0.8417,
  "confident_accuracy": 0.8998,
  "unsure_accuracy": 0.542,
- "routed_alone_share": 0.775,
- "routed_alone_accuracy": 0.8997,
- "sent_to_person_share": 0.225,
- "sent_for_risk": 0.0692,
+ "routed_alone_share": 0.7188,
+ "routed_alone_accuracy": 0.895,
+ "sent_to_person_share": 0.2812,
+ "sent_for_risk": 0.1287,
  "risk_counts": {
+  "home": 392,
+  "hardship": 514,
   "fraud": 2242,
-  "access": 449,
-  "hardship": 421,
-  "legal": 233,
-  "home": 109,
-  "vulnerable": 86,
+  "access": 683,
+  "legal": 339,
+  "vulnerable": 212,
   "discrimination": 65,
   "privacy": 9,
-  "safety": 3
+  "safety": 5
  },
  "per_team": {
   "cards": {
