@@ -2,7 +2,7 @@
 
 A prototype that sends bank complaints to the right desk, flags risk, and knows when to ask a person. Tested on 6,689 real public complaints. It costs nothing to run.
 
-**[Try the live demo](https://ssefval-hue.github.io/bank-complaint-triage/)**
+**[Try the live demo](https://youssefdaghache.github.io/bank-complaint-triage/)**
 
 ![Triage screen](docs/triage.jpg)
 
