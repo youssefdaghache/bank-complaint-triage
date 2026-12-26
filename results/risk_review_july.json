@@ -1,0 +1,170 @@
+{
+ "reviewer": "Claude (AI), from the text alone, before seeing what the rules found",
+ "purpose": "July, scored once after the rules were locked",
+ "labels": {
+  "24002829": [
+   "fraud",
+   "access"
+  ],
+  "23989374": [
+   "hardship",
+   "vulnerable"
+  ],
+  "24121432": [],
+  "24184034": [
+   "home",
+   "hardship"
+  ],
+  "23884383": [],
+  "23914227": [],
+  "24702778": [
+   "legal"
+  ],
+  "23895804": [],
+  "23846286": [
+   "fraud"
+  ],
+  "24397668": [
+   "hardship"
+  ],
+  "24252247": [
+   "fraud",
+   "legal"
+  ],
+  "24179742": [],
+  "23816467": [
+   "hardship"
+  ],
+  "23751707": [],
+  "23872094": [
+   "home",
+   "vulnerable"
+  ],
+  "24129021": [
+   "home",
+   "vulnerable"
+  ],
+  "24475026": [],
+  "24184678": [
+   "vulnerable"
+  ],
+  "23763640": [],
+  "23770659": [
+   "fraud",
+   "hardship",
+   "access"
+  ],
+  "23957897": [],
+  "24154123": [
+   "fraud"
+  ],
+  "24149633": [
+   "vulnerable",
+   "hardship",
+   "legal",
+   "access"
+  ],
+  "24205963": [],
+  "23899628": [],
+  "23740098": [
+   "home"
+  ],
+  "23900477": [
+   "privacy",
+   "legal"
+  ],
+  "23936892": [
+   "home",
+   "hardship"
+  ],
+  "24610083": [
+   "vulnerable",
+   "legal"
+  ],
+  "23915492": [],
+  "23934467": [
+   "access",
+   "vulnerable",
+   "hardship"
+  ],
+  "24396236": [
+   "home",
+   "hardship"
+  ],
+  "23954196": [
+   "vulnerable"
+  ],
+  "23745020": [],
+  "24207778": [],
+  "23940001": [],
+  "23742769": [
+   "hardship"
+  ],
+  "24149721": [],
+  "23889636": [
+   "discrimination",
+   "access",
+   "hardship"
+  ],
+  "23781220": [],
+  "23899838": [
+   "access",
+   "hardship",
+   "legal"
+  ],
+  "23841526": [],
+  "23907752": [],
+  "24184931": [
+   "hardship"
+  ],
+  "23946992": [
+   "legal"
+  ],
+  "24157148": [],
+  "23912254": [
+   "vulnerable",
+   "access",
+   "hardship"
+  ],
+  "24153275": [
+   "safety",
+   "legal",
+   "fraud"
+  ],
+  "24122116": [],
+  "23887903": [
+   "vulnerable",
+   "hardship"
+  ],
+  "24152164": [],
+  "23876396": [],
+  "24196854": [
+   "hardship"
+  ],
+  "23817857": [
+   "vulnerable"
+  ],
+  "23783106": [
+   "home",
+   "legal"
+  ],
+  "23930414": [
+   "vulnerable"
+  ],
+  "23779374": [],
+  "23949557": [
+   "home",
+   "hardship"
+  ],
+  "24355797": [
+   "fraud",
+   "hardship"
+  ],
+  "23964469": [
+   "fraud",
+   "home",
+   "vulnerable",
+   "hardship"
+  ]
+ }
+}
